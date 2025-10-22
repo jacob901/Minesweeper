@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body onload="onInit()">
+
+    <div class="game-container">
+        <h1>MINESWEEPER</h1>
+
+        <div class="game-info">
+            <div class="info-section">
+                <span class="mines-count">💣: <span id="mines-left">2</span></span>
+            </div>
+            
+            <div class="smiley-section">
+                <button class="smiley-btn" onclick="onInit()">😀</button>
+            </div>
+            
+            <div class="info-section">
+                <span class="timer">⏱️: <span id="timer">000</span></span>
+            </div>
+        </div>
+
+        <div class="level-selector">
+            <button onclick="setLevel(4, 2)" class="level-btn active">Beginner</button>
+            <button onclick="setLevel(8, 14)" class="level-btn">Medium</button>
+            <button onclick="setLevel(12, 32)" class="level-btn">Expert</button>
+        </div>
+
+        <table class="board-container">
+            <tbody class="board"></tbody>
+        </table>
+    </div>
+
+    <script src="js/game.js"></script>
+
+</body>
+
+</html>

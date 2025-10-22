@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.game-container {
+    background: #e0e0e0;
+    border: 2px solid #999;
+    padding: 20px;
+    margin: 0 auto;
+    display: inline-block;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #d0d0d0;
+    border: 2px inset #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.info-section {
+    background: #000;
+    color: #f00;
+    padding: 5px 10px;
+    border: 1px solid #999;
+    font-weight: bold;
+}
+
+.smiley-btn {
+    font-size: 1.5em;
+    background: #f0f0f0;
+    border: 2px outset #ccc;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.smiley-btn:hover {
+    background: #e0e0e0;
+}
+
+.level-selector {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+    justify-content: center;
+}
+
+.level-btn {
+    background: #ccc;
+    border: 2px outset #ccc;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.level-btn:hover {
+    background: #bbb;
+}
+
+.level-btn.active {
+    background: #999;
+}
+
+.board-container {
+    border: 3px inset #ccc;
+    background: #bbb;
+    margin: 0 auto;
+}
+
+.cell {
+    width: 25px;
+    height: 25px;
+    border: 2px outset #ccc;
+    background: #c0c0c0;
+    text-align: center;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.cell:hover {
+    background: #d0d0d0;
+}
+
+.cell.revealed {
+    border: 1px inset #999;
+    background: #f0f0f0;
+    cursor: default;
+}
+
+.cell.mine {
+    background: #f00;
+    color: #fff;
+}
+
+.cell.marked {
+    background: #ff0;
+    color: #000;
+}
+
+.cell.num-1 { color: #00f; }
+.cell.num-2 { color: #0a0; }
+.cell.num-3 { color: #f00; }
+.cell.num-4 { color: #800080; }
+.cell.num-5 { color: #800000; }
+.cell.num-6 { color: #008080; }
+.cell.num-7 { color: #000; }
+.cell.num-8 { color: #808080; }
